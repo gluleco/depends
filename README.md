@@ -27,15 +27,15 @@
 
 ## 部署到 GitHub Pages
 
-1. 在 GitHub 新建一个空仓库（不要勾选初始化 README），例如 `shanghai-c2-quiz`。
+1. 在 GitHub 新建一个空仓库（不要勾选初始化 README），例如 `depends`。
 2. 在本目录执行：
 
 ```bash
-git remote add origin https://github.com/<你的用户名>/shanghai-c2-quiz.git
+git remote add origin ssh://git@ssh.github.com:443/gluleco/depends.git
 git push -u origin main
 ```
 
 3. 仓库 Settings → Pages → Source 选择 `Deploy from a branch`，分支选 `main`、目录选 `/ (root)`，保存。
-4. 等 1~2 分钟后访问 `https://<你的用户名>.github.io/shanghai-c2-quiz/`。
+4. 等 1~2 分钟后访问 `https://gluleco.github.io/depends/`。
 
 注意：`media.js` 约 53 MB，GitHub 网页端拖拽上传单文件上限 25 MB，必须用 `git push` 推送；免费账户的 GitHub Pages 要求仓库公开。
